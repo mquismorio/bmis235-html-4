@@ -2,13 +2,13 @@
 <!--
   Author: Madison Quismorio
   GU username: mquismorio
-  Course: BMIS 235 - HTML-3
+  Course: BMIS 235 - HTML-4
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="author" content="Madison Quismorio">
-<title>Christmas</title>
+<title>Santa Cruz</title>
 
 <!-- this one line connects the page to the stylesheet -->
 <link rel="stylesheet" href="styles.css">
@@ -23,111 +23,14 @@
      ===================================================================== -->
 <nav>
     <a href="home.html"><img src="img/home.png" alt="Home"></a>
-    <a href="thanksgiving.html"><img src="img/thanksgiving.png" alt="Thanksgiving"></a>
-    <a href="christmas.html"><img src="img/christmas.png" alt="Christmas"></a>
-    <a href="newyears.html"><img src="img/newyears.png" alt="New Year's"></a>
+    <a href="carmel.html"><img src="img/thanksgiving.png" alt="Carmel"></a>
+    <a href="monterey.html"><img src="img/christmas.png" alt="Monterey"></a>
+    <a href="santacruz.html"><img src="img/newyears.png" alt="Santa Cruz"></a>
 </nav>
 
-<h1>Christmas</h1>
-<p>Our Christmas celebrations began in 2023 as well!</p>
-<p>We've taken turns hosting Christmas across 3 different households so far. We usually do some sort of gift exchange: White Elephant, Secret Santa, etc.. We feast in a way that's similar to Friendsgiving, and always make sure to make some good hot cocoa. What has become one of my favorite parts of our Christmases is picking a theme for outfits, like pj's, and colors!</p>
-
-<div class="showcase"><!-- HTML: the square photo frame and the dots row. To add a photo, copy one <div class="pc-slide"> line and change its src and alt. -->
-<div class="pc-wrap">
-  <div class="pc-stage">
-    <div class="pc-slide"><img src="Christmas.HEIC" alt="with the tree" width="1500" height="1500"></div>
-    <div class="pc-slide"><img src="Christmas2.PNG" alt="funny poses" width="1500" height="1500"></div>
-    <div class="pc-slide"><img src="Christmas3.JPG" alt="3 people" width="1500" height="1500"></div>
-  </div>
-  <div class="pc-dots"></div>
-</div>
-
-<!-- CSS: centers the carousel, keeps each photo a 300px 1:1 square, adds the 2px accent border, and fades between photos -->
-<style>
-  .showcase .pc-wrap { max-width: 400px; width: 100%; margin: 0 auto; text-align: center; font-family: Garamond, serif; }
-  .showcase .pc-wrap, .showcase .pc-wrap * { box-sizing: border-box; }
-
-  .showcase .pc-stage { position: relative; width: 300px; max-width: 100%; aspect-ratio: 1 / 1; margin: 0 auto; }
-
-  .showcase .pc-slide {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    opacity: 0; transition: opacity 0.8s ease; pointer-events: none;
-  }
-  .showcase .pc-slide.pc-active { opacity: 1; pointer-events: auto; }
-
-  .showcase .pc-slide img {
-    display: block; width: 100%; height: 100%; object-fit: cover;
-    background: #7f2c23; color: #F2E8D3; font-family: Garamond, serif;
-    border: 2px solid #F2E8D3; border-radius: 8px;
-  }
-
-  .showcase .pc-dots { display: flex; justify-content: center; gap: 4px; height: 24px; margin-top: 4px; }
-  .showcase .pc-dot {
-    width: 24px; height: 24px; padding: 0; margin: 0;
-    background: none; border: none; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .showcase .pc-dot::before {
-    content: ""; width: 10px; height: 10px; border-radius: 50%;
-    background: #F2E8D3; border: 2px solid #7f2c23;
-  }
-  .showcase .pc-dot.pc-active::before { background: #7f2c23; }
-  .showcase .pc-dot:focus-visible::before { outline: 2px solid #7f2c23; outline-offset: 2px; }
-
-  @media (prefers-reduced-motion: reduce) {
-    .showcase .pc-slide { transition: none; }
-  }
-</style>
-
-<!-- JavaScript: builds the dots, switches to the next photo every 5 seconds, lets visitors click a dot, and pauses while a mouse hovers -->
-<script>
-(function () {
-  var DELAY = 5000; // time each photo stays up, in milliseconds (5000 = 5 seconds)
-
-  [].forEach.call(document.querySelectorAll('.showcase .pc-wrap'), function (wrap) {
-    var slides = wrap.querySelectorAll('.pc-slide');
-    var dotsBox = wrap.querySelector('.pc-dots');
-    var dots = [];
-    var current = 0, timer = null, paused = false;
-    if (!slides.length) return;
-
-    for (var i = 0; i < slides.length; i++) {
-      (function (n) {
-        var dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = 'pc-dot';
-        dot.setAttribute('aria-label', 'Show photo ' + (n + 1));
-        dot.addEventListener('click', function () { go(n); });
-        dotsBox.appendChild(dot);
-        dots.push(dot);
-      })(i);
-    }
-
-    function restart() {
-      clearTimeout(timer);
-      if (!paused) timer = setTimeout(function () { go(current + 1); }, DELAY);
-    }
-
-    function go(n) {
-      current = (n + slides.length) % slides.length;
-      for (var i = 0; i < slides.length; i++) {
-        slides[i].classList.toggle('pc-active', i === current);
-        dots[i].classList.toggle('pc-active', i === current);
-      }
-      restart();
-    }
-
-    wrap.addEventListener('pointerenter', function (e) {
-      if (e.pointerType === 'mouse') { paused = true; clearTimeout(timer); }
-    });
-    wrap.addEventListener('pointerleave', function (e) {
-      if (e.pointerType === 'mouse') { paused = false; restart(); }
-    });
-
-    go(0);
-  });
-})();
-</script></div>
+<h1>Santa Cruz</h1>
+<p></p>
+<p></p>
 
   
 <!-- Footer: fill in your name -->
