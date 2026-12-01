@@ -75,7 +75,7 @@ footer {
 .blk-gallery figcaption { text-align: center; font-size: 15px; margin-top: 6px; }
 
 /* FAQ */
-.blk-faq { max-width: 600px; margin: 30px auto; }
+.blk-faq { max-width: 600px; margin: 10px auto; }
 .blk-faq details {
     border: 2px solid #dddddd;
     border-radius: 10px;
