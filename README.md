@@ -3,9 +3,9 @@
 **Live site:** https://mquismorio.github.io/bmis235-html-4/home.html
 
 ## My path
-Path 1, 2 or 3, and why I picked it.
+I picked Path 1 because it helped me understand the process by which websites are actually made. It also made me work more carefully and read the lines for errors (checking my own work).
 
 ## By hand vs by AI
-**I made:** (pages, menu, styles, blocks you adapted…)
+**I made:** I made the images for the Menu navigation, and changed the color and font styles. For the gallery block, I inserted custom files/images, the FAQ I inserted my own Q&A's and changed the color of the question boxes. For the card block I inserted images and captions, and changed the color of the block.
 **AI made:** nothing
 **I checked it by:** n/a
